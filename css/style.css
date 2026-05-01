@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+  background: #f8f9fa;
+  color: #333;
+}
+
+body.dark {
+  background: #121212;
+  color: #e0e0e0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.menu-fixo {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(18, 18, 18, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid #333;
+}
+
+body.light .menu-fixo {
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid #ddd;
+}
+
+.menu-fixo .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 20px;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #00ff9d;
+}
+
+.menu-fixo ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.menu-fixo a {
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.menu-fixo a:hover, .menu-fixo a.active {
+  color: #00ff9d;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.theme-btn:hover {
+  transform: rotate(30deg);
+}
+
+.main-content {
+  margin-top: 80px;
+  padding: 40px 0;
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.highlight {
+  color: #00ff9d;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+body.light .form-group input, body.light .form-group textarea {
+  border-color: #ccc;
+  background: white;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+  border-color: #00ff9d;
+  outline: none;
+}
+
+.btn-submit {
+  background: #00ff9d;
+  color: #121212;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn-submit:hover {
+  background: #00cc7a;
+  transform: translateY(-2px);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.project {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+body.light .project {
+  background: white;
+  border-color: #ddd;
+}
